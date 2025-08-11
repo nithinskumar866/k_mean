@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mall Customer Segmentation</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #f4f4f4; padding: 30px; }
+        .container { max-width: 500px; margin: auto; background: white; padding: 20px; border-radius: 8px; }
+        h1 { text-align: center; color: #333; }
+        input { width: 100%; padding: 8px; margin: 5px 0; }
+        button { background: #333; color: white; padding: 10px; border: none; cursor: pointer; }
+        button:hover { background: #555; }
+        .output { margin-top: 20px; padding: 10px; background: #e0f7fa; border-radius: 5px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Mall Customer Segmentation</h1>
+        <form action="/predict" method="post">
+            <label>Age:</label>
+            <input type="number" name="Age" required>
+            <label>Annual Income:</label>
+            <input type="number" name="AnnualIncome" required>
+            <label>Spending Score (1-100):</label>
+            <input type="number" name="SpendingScore" required>
+            <button type="submit">Predict Cluster</button>
+        </form>
+        {% if prediction_text %}
+            <div class="output">
+                <h3>{{ prediction_text }}</h3>
+            </div>
+        {% endif %}
+    </div>
+</body>
+</html>
