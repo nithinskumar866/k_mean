@@ -1,11 +1,11 @@
 
 # Mall Customer Segmentation using K-Means
 
-## 📌 Project Overview
+##  Project Overview
 This project implements a **K-Means Clustering** model to segment mall customers based on their **Age**, **Annual Income**, and **Spending Score**.  
 The goal is to group customers into clusters for targeted marketing strategies.
 
-## 📂 Folder Structure
+##  Folder Structure
 ```
 kmeans_app/
 │── app.py                  # Flask web application
@@ -19,7 +19,7 @@ kmeans_app/
 │   ├── mall_customers.csv  # Dataset
 ```
 
-## 🚀 How to Run
+##  How to Run
 1. Install dependencies:
 ```bash
 pip install flask pandas scikit-learn joblib
@@ -37,15 +37,17 @@ python app.py
 http://127.0.0.1:5000/
 ```
 
-## 📊 Dataset
+## Picture
+Input page:
+![alt text](image.png)
+
+Output page:
+![alt text](image-1.png)
+
+##  Dataset
 The dataset contains the following columns:
 - **CustomerID**: Unique ID for each customer
 - **Age**: Age of the customer
 - **AnnualIncome**: Annual income in USD
 - **SpendingScore**: Score assigned by the mall (1-100)
 
-## 🖼 Future Work
-- Add interactive visualizations of clusters
-- Deploy the model using Docker or cloud platforms
-
-![Mall Customers](mall_customers.png)
